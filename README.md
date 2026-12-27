@@ -19,12 +19,14 @@ ha. I Paesi si scaricano la prima volta solo quando il tiratore lo chiede.
 
 1. `controlla_nuove_finali.py`: finali internazionali, dall'archivio ISSF e da results.sius.com;
 2. `nazionali.py`: campionati nazionali assoluti, da results.sius.com;
-3. `federazioni.py`: campionati nazionali dai siti delle federazioni che li pubblicano in PDF (quello indiano si legge con
+3. `italiane.py`: Campionati Italiani, da results.sius.com; la gara non è nell'elenco pubblico e il suo codice si prende
+   dai link delle notizie UITS (`python italiane.py --codice <codice>` se un anno il link non c'è);
+4. `federazioni.py`: campionati nazionali dai siti delle federazioni che li pubblicano in PDF (quello indiano si legge con
    `leggi_finali_nrai.py`);
-4. `pacchetti.py`: rifà i pacchetti e il catalogo.
+5. `pacchetti.py`: rifà i pacchetti e il catalogo.
 
 Entrano solo le finali che si possono rigiocare: 24 colpi, 8 finalisti, i colpi di tutti e le somme che tornano con
-i parziali ufficiali. I Campionati Italiani si aggiungono a mano (`leggi_finali_pdf_sius.py`).
+i parziali ufficiali.
 
 ## Aggiungere a mano la finale di un altro sito
 

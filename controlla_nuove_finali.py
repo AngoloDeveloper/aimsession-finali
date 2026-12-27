@@ -13,7 +13,8 @@ e i pacchetti da scaricare (pacchetti.py). Guarda due siti:
   (le stesse che poi finiscono nell'archivio ISSF); la finale si legge dal PDF «Final RankList» con
   leggi_finali_pdf_sius.py (serve PyMuPDF). Quando la stessa finale esce poi nell'archivio ISSF non si
   aggiunge una seconda volta: si riconosce dai colpi del vincitore.
-  I Campionati Italiani non sono nell'elenco pubblico (si aprono solo col loro codice): restano a mano.
+  I Campionati Italiani non sono nell'elenco pubblico (si aprono solo col loro codice): li cerca
+  italiane.py, nel giro settimanale.
 
 Lo lancia l'hook di avvio di Claude Code (.claude/settings.local.json) a ogni apertura:
     python controlla_nuove_finali.py --hook

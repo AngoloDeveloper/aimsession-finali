@@ -11,7 +11,7 @@ Lo chiama aggiorna.py una volta alla settimana. A mano:
     python nazionali.py              # le 40 gare più recenti
     python nazionali.py --pagine 13  # tutto l'elenco (circa 250 gare)
 
-I Campionati Italiani non passano da qui: hanno il loro file (finali_italiane.json, leggi_finali_pdf_sius.py).
+I Campionati Italiani non passano da qui: li cerca italiane.py, e hanno il loro file (finali_italiane.json).
 Le finali di altri siti si aggiungono con aggiungi() (vedi il README).
 """
 
@@ -234,6 +234,28 @@ def leggi_pdf(contenuto):
     return []
 
 
+def eventi(pagina):
+    """Gli eventi della pagina di una gara: {sigla: nome}."""
+    trovati = {html.unescape(s): html.unescape(t)
+               for s, t in re.findall(r'ShootEvent=([^"&]+)"[^>]*?title="([^"]*)"', pagina)}
+    for celle in controllo.sius_grid(pagina)[1]:
+        if len(celle) >= 4:
+            trovati.setdefault(celle[2], celle[3])
+    return trovati
+
+
+def classifica_finale(gara, sigla):
+    """(indirizzo del PDF, giorno) della classifica della finale di un evento; None se non è ancora pubblicata."""
+    documenti = issf.get(f"{controllo.SIUS}/ShootEvent.aspx?Championship={gara}"
+                         f"&ShootEvent={urllib.parse.quote(sigla)}", strict=True)
+    for percorso, celle in zip(*controllo.sius_grid(documenti)):
+        if (percorso.lower().endswith(".pdf") and len(celle) >= 3 and celle[1] == "RankList"
+                and re.fullmatch(r"finale?s?", celle[0].strip(), re.I)):
+            return (f"{controllo.SIUS}/DownloadFile.aspx?Championship={gara}"
+                    f"&FileName={urllib.parse.quote(percorso, safe='/')}", controllo.sius_day(celle[2]))
+    return None
+
+
 def elenco(pagine):
     """Le gare dell'elenco pubblico, dalle più recenti; 20 per pagina."""
     prima = issf.get(f"{controllo.SIUS}/Championships.aspx", strict=True)
@@ -276,31 +298,22 @@ def _guarda(gare, stato, nuove, log, scaduto, oggi):
         noc, titolo = riconosciuta
         log(f"{noc} {gara['start']} {gara['name']} ({gara['place']})")
         pagina = issf.get(f"{controllo.SIUS}/Events.aspx?Championship={gara['id']}", strict=True)
-        eventi = {html.unescape(s): t for s, t in re.findall(r'ShootEvent=([^"&]+)"[^>]*?title="([^"]*)"', pagina)}
-        for celle in controllo.sius_grid(pagina)[1]:
-            if len(celle) >= 4:
-                eventi.setdefault(celle[2], celle[3])
         fatti = set(fatto.get("eventi", []))
-        for sigla, nome_evento in eventi.items():
+        for sigla, nome_evento in eventi(pagina).items():
             tipo = evento(sigla, nome_evento)
             if tipo is None or sigla in fatti:
                 continue
-            documenti = issf.get(f"{controllo.SIUS}/ShootEvent.aspx?Championship={gara['id']}"
-                                 f"&ShootEvent={urllib.parse.quote(sigla)}", strict=True)
-            for percorso, celle in zip(*controllo.sius_grid(documenti)):
-                if not (percorso.lower().endswith(".pdf") and len(celle) >= 3 and celle[1] == "RankList"
-                        and re.fullmatch(r"finale?s?", celle[0].strip(), re.I)):
-                    continue
-                url = (f"{controllo.SIUS}/DownloadFile.aspx?Championship={gara['id']}"
-                       f"&FileName={urllib.parse.quote(percorso, safe='/')}")
-                giorno = controllo.sius_day(celle[2]) or controllo.sius_day(gara["start"])
-                f = finale(noc, titolo, gara["place"], giorno.isoformat(), *tipo,
-                           leggi_pdf(issf.get(url, strict=True, binary=True)), gara["id"][:8], url)
-                log(f"   {sigla}: {'finale letta' if f else 'finale non rigiocabile'}")
-                if f:  # se non si legge si riprova finché la gara è recente: può uscire una classifica corretta
-                    fatti.add(sigla)
-                    nuove.append(f)
-                break
+            documento = classifica_finale(gara["id"], sigla)
+            if documento is None:
+                continue
+            url, giorno = documento
+            giorno = giorno or controllo.sius_day(gara["start"])
+            f = finale(noc, titolo, gara["place"], giorno.isoformat(), *tipo,
+                       leggi_pdf(issf.get(url, strict=True, binary=True)), gara["id"][:8], url)
+            log(f"   {sigla}: {'finale letta' if f else 'finale non rigiocabile'}")
+            if f:  # se non si legge si riprova finché la gara è recente: può uscire una classifica corretta
+                fatti.add(sigla)
+                nuove.append(f)
         partenza = controllo.sius_day(gara["start"])
         stato[gara["id"]] = {"gara": pulito(gara["name"]), "eventi": sorted(fatti),
                              "chiusa": partenza is not None and oggi - partenza > CHIUSA}

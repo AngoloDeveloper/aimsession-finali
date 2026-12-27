@@ -3,8 +3,8 @@
 """
 aggiorna.py
 ===========
-Il giro settimanale: cerca le finali nuove, internazionali (archivio ISSF e sito SIUS) e nazionali (sito SIUS e
-siti delle federazioni), e rifà i pacchetti dell'app. Lo lancia GitHub ogni lunedì (.github/workflows/aggiorna.yml); a mano:
+Il giro settimanale: cerca le finali nuove, internazionali (archivio ISSF e sito SIUS) e nazionali (sito SIUS,
+Campionati Italiani dalle notizie UITS e siti delle federazioni), e rifà i pacchetti dell'app. Lo lancia GitHub ogni lunedì (.github/workflows/aggiorna.yml); a mano:
     python aggiorna.py
 Un sito che non risponde non ferma gli altri: si riprova la settimana dopo. In quel caso esce con codice 1,
 dopo aver salvato quello che ha trovato.
@@ -16,6 +16,7 @@ from datetime import date
 
 import controlla_nuove_finali as controllo
 import federazioni
+import italiane
 import nazionali
 import pacchetti
 
@@ -31,6 +32,9 @@ def main():
         nuove += [f["id"] for f in nazionali.cerca()]
     except Exception as e:  # sito cambiato o irraggiungibile
         errori.append(f"nazionali: {e}")
+    aggiunte, problemi = italiane.cerca()
+    nuove += aggiunte
+    errori += problemi
     aggiunte, problemi = federazioni.cerca()
     nuove += [f["id"] for f in aggiunte]
     errori += problemi
