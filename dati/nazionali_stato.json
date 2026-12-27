@@ -1,0 +1,186 @@
+{
+ "0081d459-64ec-4b91-8d4d-ffa3913b6e8c": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW"
+  ],
+  "gara": "SM Luftpistol 2024"
+ },
+ "00867bdd-788d-4b8b-923f-359bb3810225": {
+  "chiusa": true,
+  "eventi": [
+   "12-C10 D1",
+   "13-C10 S1",
+   "25-P10 D1",
+   "26-P10 S1"
+  ],
+  "gara": "48e CDF 10/18M"
+ },
+ "0e6aca05-dcd7-4328-a9c9-235b5d6c4058": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW",
+   "ARM",
+   "ARW"
+  ],
+  "gara": "SAGA2024国民スポーツ大会ライフル射撃競技会"
+ },
+ "0f4f69fc-2eb4-483f-9a60-fdb5891d14aa": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW",
+   "ARM",
+   "ARW"
+  ],
+  "gara": "37th National Games 2023"
+ },
+ "25622d9a-4383-4c6b-a8b1-ddc6302081a3": {
+  "chiusa": true,
+  "eventi": [
+   "LGM",
+   "LGW",
+   "LPM",
+   "LPW"
+  ],
+  "gara": "Deutsche Meisterschaften 2024"
+ },
+ "28138926-4e9b-43b7-9e22-b93ba917a144": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW",
+   "ARM",
+   "ARW"
+  ],
+  "gara": "CAMPEONATO DE ESPAÑA DE AIRE COMPRIMIDO"
+ },
+ "2d8e966f-48fe-4074-9685-a4183ec113a2": {
+  "chiusa": true,
+  "eventi": [
+   "LGM",
+   "LGW",
+   "LPM",
+   "LPW"
+  ],
+  "gara": "Deutsche Meisterschaften 2025"
+ },
+ "33c6a563-321f-47da-927d-f0a655d66091": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW",
+   "ARM",
+   "ARW"
+  ],
+  "gara": "第80回国民スポーツ大会青の煌めきあおもり国スポ"
+ },
+ "3a97b1f9-29a5-4518-b4af-0f9022f3c1ed": {
+  "chiusa": true,
+  "eventi": [
+   "APW",
+   "ARW"
+  ],
+  "gara": "Deutsche Meisterschaften **"
+ },
+ "5b75f1df-6042-4b8e-8276-1c39bbdad0ee": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW",
+   "ARM"
+  ],
+  "gara": "Saudi Games"
+ },
+ "7811780a-01e4-48db-a708-817c393d60bd": {
+  "chiusa": true,
+  "eventi": [
+   "AR60",
+   "AR60W"
+  ],
+  "gara": "2025年度全日本社会人スポーツ射撃競技選手権大会 兼 全国ジュニアスポーツ射撃競技大会"
+ },
+ "81e7e67f-98a2-4f69-b1d4-7991a0f9bbcc": {
+  "chiusa": true,
+  "eventi": [],
+  "gara": "Schweizermeisterschaften Thun 2026 **"
+ },
+ "87204f3b-579b-47e6-9f9b-c445846ad9d3": {
+  "chiusa": true,
+  "eventi": [
+   "27-C10-D1",
+   "29-C10-S1",
+   "45-P10-D1",
+   "46-P10-S1"
+  ],
+  "gara": "CDF 10/18M 2024"
+ },
+ "8c87d975-a3d7-4fa8-a1a0-9349f8586fcd": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW",
+   "ARM",
+   "ARW"
+  ],
+  "gara": "Campeonato Brasileiro Final 2025"
+ },
+ "9d01b7e6-72c2-44c8-9ea3-184d57f5f372": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW",
+   "ARM",
+   "ARW"
+  ],
+  "gara": "38th NATIONAL GAMES 2025"
+ },
+ "a0bf638d-c510-4479-9493-684d9d40b075": {
+  "chiusa": true,
+  "eventi": [
+   "ARM",
+   "ARW"
+  ],
+  "gara": "DM 2024 10m Luftriffel"
+ },
+ "bd2598bd-9a0d-4745-a1d4-a24c15938a87": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "ARM"
+  ],
+  "gara": "Saudi Games"
+ },
+ "dd4bb6bb-fc41-4bc4-96d1-6b3cfa039405": {
+  "chiusa": true,
+  "eventi": [
+   "26-C10 D1",
+   "29-C10 S1",
+   "40-P10 D1",
+   "41-P10 S1"
+  ],
+  "gara": "CDF 10-18M 2025"
+ },
+ "e41059ed-09cd-4094-8a00-8d15b6722c5f": {
+  "chiusa": true,
+  "eventi": [
+   "APM",
+   "APW",
+   "ARM",
+   "ARW"
+  ],
+  "gara": "燃ゆる感動かごしま国体2023 ライフル射撃"
+ },
+ "e75e22a4-e3c2-45cb-94b6-69cc40c375d5": {
+  "chiusa": true,
+  "eventi": [
+   "LG60",
+   "LG60W",
+   "LP60",
+   "LP60W"
+  ],
+  "gara": "Deutsche Meisterschaften 2023 Finale"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "format": 1,
+ "packages": [
+  {
+   "id": "AUS",
+   "version": "4d53e658d15b9562ed3ea94d81c2fc1125fe17323d6193c31b67fbcb263bfcf3",
+   "updated": "2026-12-27",
+   "bytes": 4459,
+   "pistol": 1,
+   "rifle": 3
+  },
+  {
+   "id": "AUT",
+   "version": "4608833e21a776173e758c27774a717f6acb0af3186ae286bf149d432772eaf8",
+   "updated": "2026-12-27",
+   "bytes": 34583,
+   "pistol": 16,
+   "rifle": 15
+  },
+  {
+   "id": "BRA",
+   "version": "65d0fa208f6e374e00c506ee5f18337855dd28da800cd9def58887f546f133f3",
+   "updated": "2026-12-27",
+   "bytes": 4514,
+   "pistol": 2,
+   "rifle": 2
+  },
+  {
+   "id": "CAN",
+   "version": "416659fa6dc3cefa52433467f5693ce1f872131a67a2263087966e50bd9e3b13",
+   "updated": "2026-12-27",
+   "bytes": 11022,
+   "pistol": 8,
+   "rifle": 2
+  },
+  {
+   "id": "CRO",
+   "version": "ca129a6a209352c88dcae51b22769eb5eaa3b0792713c760a8640d55e4749357",
+   "updated": "2026-12-27",
+   "bytes": 23990,
+   "pistol": 10,
+   "rifle": 10
+  },
+  {
+   "id": "DEN",
+   "version": "8eaad417b2e062eedf0b37a9a9d2435bcac2b57b3212a1f5287ba61372220d33",
+   "updated": "2026-12-27",
+   "bytes": 13855,
+   "pistol": 6,
+   "rifle": 6
+  },
+  {
+   "id": "ESP",
+   "version": "9c4290203049d8d894c65301d3a9fea441c6046f12af7e37c1f7511555d3a0f9",
+   "updated": "2026-12-27",
+   "bytes": 4867,
+   "pistol": 2,
+   "rifle": 2
+  },
+  {
+   "id": "EST",
+   "version": "20b86b5dc0728759ef74d88ef8fc82672e93f4c78257493f28695019d1934b9e",
+   "updated": "2026-12-27",
+   "bytes": 33097,
+   "pistol": 15,
+   "rifle": 14
+  },
+  {
+   "id": "FRA",
+   "version": "415e288c7f19bfece43265593665be39912c09714b8c8c7946c33cc5fce106d1",
+   "updated": "2026-12-27",
+   "bytes": 13982,
+   "pistol": 6,
+   "rifle": 6
+  },
+  {
+   "id": "GBR",
+   "version": "be9b5cab82ad79fa555ba21c87425fac2655c387d6fa14731acf1974ff39fab3",
+   "updated": "2026-12-27",
+   "bytes": 20411,
+   "pistol": 12,
+   "rifle": 8
+  },
+  {
+   "id": "GER",
+   "version": "7adbe35461a2f31927df2ac50121bf29a57928890ff0cbc019ad48ef36440007",
+   "updated": "2026-12-27",
+   "bytes": 16092,
+   "pistol": 7,
+   "rifle": 7
+  },
+  {
+   "id": "IND",
+   "version": "bff54e587e2ff24f119164619cc1121e1423fb3fae600a819b2ac73da85724bd",
+   "updated": "2026-12-27",
+   "bytes": 44234,
+   "pistol": 18,
+   "rifle": 20
+  },
+  {
+   "id": "INT",
+   "version": "4e43f29cbd1b24a0cc76fca6a6a5a89940f200ba0d3615faa36e00e337296303",
+   "updated": "2026-12-27",
+   "bytes": 226359,
+   "pistol": 107,
+   "rifle": 108
+  },
+  {
+   "id": "ITA",
+   "version": "ae8609c9d4f576b0424294febf92fc91e371d8c1fc42fec5e6023bfaadeef9a2",
+   "updated": "2026-12-27",
+   "bytes": 43379,
+   "pistol": 18,
+   "rifle": 18
+  },
+  {
+   "id": "JPN",
+   "version": "32711b3614072ff2a4f8f0c9055658419ca1eabe38cb09db2138ad07e66005d5",
+   "updated": "2026-12-27",
+   "bytes": 16259,
+   "pistol": 6,
+   "rifle": 8
+  },
+  {
+   "id": "KSA",
+   "version": "4d308cb493657f3eb408c72ef640097877daf5bd9765cca51a384b9e8385b5bf",
+   "updated": "2026-12-27",
+   "bytes": 5141,
+   "pistol": 3,
+   "rifle": 2
+  },
+  {
+   "id": "POR",
+   "version": "b6777c238bd57a48d5465f562c2c9f17dc7ed2186a79093b8b711728de89b9ea",
+   "updated": "2026-12-27",
+   "bytes": 28417,
+   "pistol": 12,
+   "rifle": 15
+  },
+  {
+   "id": "SLO",
+   "version": "f65c12c4d272f229ab885291755a18652288174213ed5f27c116319a1be82b55",
+   "updated": "2026-12-27",
+   "bytes": 4486,
+   "pistol": 2,
+   "rifle": 2
+  },
+  {
+   "id": "SRB",
+   "version": "48ea97a38a9d3bba955fc343ed8eacac9ec9298c3f3880b82ca607c4a684dffd",
+   "updated": "2026-12-27",
+   "bytes": 42938,
+   "pistol": 18,
+   "rifle": 18
+  },
+  {
+   "id": "SUI",
+   "version": "16eb6cb6c5f7b4fa2b24004522d08bd01b7ad7f0c0352ebc75d039a2d6728256",
+   "updated": "2026-12-27",
+   "bytes": 36962,
+   "pistol": 17,
+   "rifle": 18
+  },
+  {
+   "id": "SWE",
+   "version": "e5cff2530d18d0d01f0497dd1aebb3f0e6df8fc6532d7eecd697f8c4c3fa2b4d",
+   "updated": "2026-12-27",
+   "bytes": 6500,
+   "pistol": 4,
+   "rifle": 2
+  }
+ ]
+}
