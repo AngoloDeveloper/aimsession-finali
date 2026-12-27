@@ -1,0 +1,29 @@
+{
+ "47a69c14-bb1f-4024-8bc5-c9c9e4a35c90": {
+  "chiusa": true,
+  "eventi": [
+   "C10D",
+   "C10U",
+   "P10D",
+   "P10U"
+  ],
+  "gara": "CAMPIONATI ITALIANI 2026 10m FIERA DI ROMA",
+  "trovata": "2026-12-27"
+ },
+ "4c5e6fa9-00d4-4ebf-b77f-079a72737560": {
+  "chiusa": true,
+  "gara": "XXX Trofeo delle Regioni FIERA DI ROMA"
+ },
+ "84fd6b13-2d48-48e1-affb-aa09ec956bee": {
+  "chiusa": false,
+  "eventi": [],
+  "gara": "CAMPIONATI ITALIANI 300m 2026 TOLMEZZO",
+  "trovata": "2026-12-27"
+ },
+ "8baf3e4e-a89d-4579-9dd4-f5ae74747155": {
+  "chiusa": false,
+  "eventi": [],
+  "gara": "CAMPIONATI ITALIANI 2026 25-50m ROMA",
+  "trovata": "2026-12-27"
+ }
+}
